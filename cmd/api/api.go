@@ -110,6 +110,7 @@ func (app *application) mount() http.Handler {
 	mux.HandleFunc("GET /v1/rest/instructors", app.getInstructors)
 	mux.HandleFunc("GET /v1/rest/reviews/instructors", app.getAllInstructorReviews)
 	mux.HandleFunc("GET /v1/rest/reviews/instructors/{instructor_name}", app.getInstructorReviews)
+	mux.HandleFunc("GET /v1/rest/reviews/recent", app.getRecentReviews)
 	mux.HandleFunc("GET /v1/rest/reviews/courses", app.getAllCourseReviews)
 	mux.HandleFunc("GET /v1/rest/reviews/courses/{course_code}", app.getCourseReviews)
 
